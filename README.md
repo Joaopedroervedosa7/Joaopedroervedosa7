@@ -25,17 +25,22 @@ Plataforma de venda de ingressos para produtores de eventos.
 
 <sub>React · Vite · TypeScript · Tailwind · Firebase · Cloud Functions · Mercado Pago</sub>
 
+#### [BLACKOUT](https://blackout-portfolio-one.vercel.app) · site de festa
+
+Site de uma página para vender os ingressos de uma festa, sem backend e sem taxa de plataforma.
+
+- Contagem regressiva, line-up e lotes que viram sozinhos quando esgotam
+- Pix copia e cola gerado na hora, já com o valor exato do pedido
+- Confirmação pelo WhatsApp com a mensagem pronta: lote, ingressos e nomes para a lista
+- Vendas atualizadas por uma planilha do Google, direto do celular
+
+<sub>HTML · CSS · JavaScript · Pix · Google Sheets · Vercel</sub>
+
 ### Tecnologias
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,tailwind,firebase,vercel,git&perline=11" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Node.js, Tailwind, Firebase, Vercel e Git" />
+</p>
 
 ---
 
@@ -48,5 +53,6 @@ Full stack developer (Next.js, TypeScript, Node). I build websites and systems t
 
 - **[Barker's Protein](https://barkersprotein.com.br)**: official site of a protein shake chain. Online ordering paid with Pix or card, paid orders flowing straight into the stores' POS, an SMS loyalty program, gift cards, and an in-store tablet dashboard.
 - **[WynTicket](https://wynticket.com.br)**: ticketing platform for parties. Ticket lots and group discounts, Pix and card checkout, QR code tickets with transfers, and door check-in that works offline.
+- **[BLACKOUT](https://blackout-portfolio-one.vercel.app)**: one-page party ticket site with no backend. Countdown, line-up, ticket lots that switch automatically, Pix codes generated with the exact amount, and WhatsApp confirmation with the guest list.
 
 </details>
