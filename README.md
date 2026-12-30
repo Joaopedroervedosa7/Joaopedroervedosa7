@@ -1,8 +1,4 @@
-## Oi! Sou João Pedro 👋
-
-**Desenvolvedor full stack** · Next.js, TypeScript e Node
-
-Crio sites e sistemas que fazem negócios funcionarem de verdade: pedido online, pagamento, integração com o sistema da loja e fidelidade de clientes. Do banco de dados à tela do celular, com teste antes de ir para o ar.
+## Oi! Sou João Pedro 
 
 ### Projetos
 
