@@ -39,7 +39,7 @@ Site de uma página para vender os ingressos de uma festa, sem backend e sem tax
 ### Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,tailwind,firebase,vercel,git&perline=11" alt="TypeScript, JavaScript, React, Next.js, Node.js, MySql, Firebase, Vercel e Git" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,mysql,firebase,vercel,git&perline=9" alt="TypeScript, JavaScript, React, Next.js, Node.js, MySQL, Firebase, Vercel e Git" />
 </p>
 
 ---
